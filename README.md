@@ -52,8 +52,6 @@ Text Creativity (hereinafter referred to as "this software") is a visual text ad
 
 ![image01.png](images/image01.png)
 
-*图 1　新建工程窗口：游戏名、画布分辨率、工作区、项目路径，四项确认完就点「创建项目」*
-
 ### 保存、自动保存与留档
 
 - 「保存项目」把当前章节、场景、卡片、变量、物品、界面设置全部写回工程文件；修改时软件也会自动保存，状态栏有提示。
@@ -65,8 +63,6 @@ Text Creativity (hereinafter referred to as "this software") is a visual text ad
 图 2 是软件的主界面，也是使用中最常停留的一屏。把这张图上的六个位置记住，后面所有操作都是在这些位置上发生。
 
 ![image02.png](images/image02.png)
-
-*图 2　主界面（剧情页）：① 顶栏　② 左导航　③ 章节栏　④ 场景条　⑤ 卡片区　⑥ 右侧预览与场景关系*
 
 ### 顶栏九个按钮
 
@@ -99,8 +95,6 @@ Text Creativity (hereinafter referred to as "this software") is a visual text ad
 
 ![image03.png](images/image03.png)
 
-*图 3　素材页：顶部分类与排序，中间是素材格子，每格右下有「记入图鉴」开关*
-
 ### 两种导入方式
 
 - 点顶栏「导入素材」，一次选中多个文件；
@@ -127,8 +121,6 @@ Text Creativity (hereinafter referred to as "this software") is a visual text ad
 
 ![image04.png](images/image04.png)
 
-*图 4　剧情页卡片区局部：顶部是章节栏与场景条，中间是卡片区（场景卡 / 台词卡展开的样子），底部是添加演出条*
-
 ###演出卡
 
 | 组别 | 卡片 | 用途 |
@@ -142,8 +134,6 @@ Text Creativity (hereinafter referred to as "this software") is a visual text ad
 ## 角色与立绘
 
 ![image05.png](images/image05.png)
-
-*图 5　角色页：每个角色一张卡，显示名、名字颜色、立绘与表情都绑在这里*
 
 角色页登记的是「谁在说话」。每个角色包含：显示名、内部标识、头像、默认立绘、名字颜色、是否在对话框显示名字。
 
@@ -159,8 +149,6 @@ Text Creativity (hereinafter referred to as "this software") is a visual text ad
 
 ![image06.png](images/image06.png)
 
-*图 6　变量页：每个变量一张卡，下面按章节列出「在哪里被改过、判断过」*
-
 ### 建一个变量
 
 在「变量」页点「新建变量」，填变量名、初始值、说明。「合并到」决定它显示在哪里：单独显示为画面左上角的小牌，或合并进「状态」这个整合 UI 里。勾「显示名称」玩家才看得见。
@@ -170,12 +158,9 @@ Text Creativity (hereinafter referred to as "this software") is a visual text ad
 每个变量卡下面会自动列出使用位置，并按章节分组，例如「第一章 · 雨夜　1 处」，点标题能展开/折叠。右边还有「去看」直接跳到那张卡。页面右上「全部收起」一次收完——几十个变量的大工程，这个功能能省很多时间。
 
 
-
-## 第八章　物品与商店
+## 物品与商店
 
 ![image07.png](images/image07.png)
-
-*图 7　物品页：左侧是物品定义，右侧是物品栏预览与排序方式*
 
 ### 新建物品
 
@@ -184,14 +169,6 @@ Text Creativity (hereinafter referred to as "this software") is a visual text ad
 ### 物品栏长什么样
 
 玩家点左下角「物品」按钮打开物品栏：格子按名称排序，每页 15 个，超出自动分页。鼠标悬停显示名称与描述，点开看大图。
-
-### 三种发放方式
-
-- 物品卡：直接给或收回。勾「显示物品按钮」后，玩家才能随时打开物品栏；没选具体物品时，这张卡只负责让按钮出现，不发放任何东西、也不弹提示——这是有意设计的用法。
-
-- 交互点动作：点画面某处拿到物品。
-
-- 商店购买 / 合成：花钱买，或用材料合成。
 
 ### 商店卡
 
@@ -211,7 +188,6 @@ Text Creativity (hereinafter referred to as "this software") is a visual text ad
 
 ![image08.png](images/image08.png)
 
-*图 8　交互页：左边是交互专用图片库，右边是「这一场的交互」，点「给这一场加交互」直接在剧本里插卡*
 
 ### 交互图片是独立的一库
 
@@ -233,7 +209,6 @@ Text Creativity (hereinafter referred to as "this software") is a visual text ad
 
 ![image09.png](images/image09.png)
 
-*图 9　菜单页：左边全是表单，右边是实时预览，改哪个都能立刻看到*
 
 ### 先决定「打开游戏后是什么」
 
@@ -259,7 +234,6 @@ Text Creativity (hereinafter referred to as "this software") is a visual text ad
 
 ![image10.png](images/image10.png)
 
-*图 10　界面页：顶上一排是整体配色预设，下面按卡片类型分组，逐项调对话框、选项卡、标题卡的外观*
 
 ### 按卡片类型分组调
 
@@ -274,7 +248,6 @@ Text Creativity (hereinafter referred to as "this software") is a visual text ad
 
 ![image11.png](images/image11.png)
 
-*图 11　运行窗口的第一屏：菜单页。这里是「先显示菜单」的样子，按钮来自菜单页的设置*
 
 ### 控制条
 
