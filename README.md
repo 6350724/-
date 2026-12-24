@@ -806,10 +806,6 @@ Only these shortcuts are currently implemented; use interface buttons for everyt
 
 Thank you for your donation. I will keep updating and improving the software.
 
-**💚 请我喝咖啡**
-
-**💚 Buy Me a Coffee**
-
 | 支付宝收款码 | 微信收款码 |
 | --- | --- |
 | ![支付宝收款码](images/qr-alipay.jpg) | ![微信收款码](images/qr-wechat.jpg) |
