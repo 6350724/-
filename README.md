@@ -802,9 +802,9 @@ Only these shortcuts are currently implemented; use interface buttons for everyt
 
 ## Support the Project
 
-您的捐赠将用于支持开发和维护工作，包括但不限于服务器维护、域名续费等。如果这个工具对您有帮助，欢迎请我喝杯咖啡。
+感谢您的打赏捐赠，我会继续更新软件和完善。
 
-Your donations support ongoing development and maintenance, including but not limited to server upkeep and domain renewal. If this tool has been helpful, feel free to buy me a coffee.
+Thank you for your donation. I will keep updating and improving the software.
 
 **💚 请我喝咖啡**
 
@@ -813,7 +813,3 @@ Your donations support ongoing development and maintenance, including but not li
 | 支付宝收款码 | 微信收款码 |
 | --- | --- |
 | ![支付宝收款码](images/qr-alipay.jpg) | ![微信收款码](images/qr-wechat.jpg) |
-
-| Alipay QR Code | WeChat QR Code |
-| --- | --- |
-| ![Alipay QR Code](images/qr-alipay.jpg) | ![WeChat QR Code](images/qr-wechat.jpg) |
