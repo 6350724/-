@@ -14,9 +14,9 @@
 
 Text Creativity (hereinafter referred to as "this software") is a visual text adventure game (AVG) creation tool designed for individual creators and small teams. Users need not write code; simply arrange performance cards in sequence within the editing interface to combine elements such as dialogue, character illustrations, backgrounds, music, choices, variables, interaction points, items, and stores with rules. This allows for the completion of a playable text adventure game, which can then be exported in one click as a Windows desktop version or an Android mobile version.
 
-### 1.2　一个工程就是一个文件夹
+### 一个工程就是一个文件夹
 
-### 1.2 A Project Is a Single Folder
+### A Project Is a Single Folder
 
 软件用「工程」来管理作品。一个工程对应磁盘上的一个文件夹，里面装着剧本数据（project.json）、按类型分好的素材（assets）、封面与图标（cover）。所以：
 
@@ -30,9 +30,9 @@ The software organizes your work as a "project". One project maps to one folder 
 - Images, audio and video are never packed into the data file, so even a large project is not corrupted by software upgrades;
 - To back up, just copy the folder — there is no separate backup step.
 
-### 1.3　你能做出什么
+### 你能做出什么
 
-### 1.3 What You Can Make
+### What You Can Make
 
 | 导出方式 | 得到什么 | 适合 |
 | --- | --- | --- |
@@ -74,9 +74,9 @@ The software organizes your work as a "project". One project maps to one folder 
 | Menu | First screen on launch: title, button labels, menu music |
 | Plugins | Plugin (mod) directory for script-based extensions; beginners can ignore it |
 
-### 2.1　新建工程
+### 新建工程
 
-### 2.1 Creating a New Project
+### Creating a New Project
 
 1. 点顶栏的「新建项目」，弹出「先给游戏取个名字」窗口。
 2. 填「游戏名」。这个名字会同时成为游戏窗口标题和工程文件夹名，尽量用中文或英文，别带 \ / : * ? 之类符号。
@@ -100,17 +100,17 @@ The software organizes your work as a "project". One project maps to one folder 
 
 Once created, you get an empty script: one chapter, one scene, zero cards. Take two minutes to get familiar with the interface before rushing in.
 
-### 2.2　打开已有的工程
+### 打开已有的工程
 
-### 2.2 Opening an Existing Project
+### Opening an Existing Project
 
 点「打开项目」，选中工程文件夹即可。软件在打开时只登记素材路径、不逐张读图，所以十几 GB 的工程也是几秒打开；代价是第一次看到某张缩略图时会稍微等一下。
 
 Click **Open Project** and select the project folder. On open the software only registers asset paths and does not read every image, so a project of ten-plus GBs still opens in seconds; the trade-off is a brief wait the first time a thumbnail is rendered.
 
-### 2.3　保存、自动保存与留档
+### 保存、自动保存与留档
 
-### 2.3 Saving, Auto-save and Snapshots
+### Saving, Auto-save and Snapshots
 
 - 「保存项目」把当前章节、场景、卡片、变量、物品、界面设置全部写回工程文件；修改时软件也会自动保存，状态栏有提示。
 - 新建场景、批量录入台词、导出之前，软件会自动留一份「版本留档」。想手动留一份，去「版本」页点「立即留档」。
@@ -120,9 +120,9 @@ Click **Open Project** and select the project folder. On open the software only 
 - Before you create a scene, bulk-enter dialogue or export, the software automatically keeps a **version snapshot**. To save one manually, go to the **Versions** page and click **Snapshot Now**.
 - Broke something? Don't panic: open the **Versions** page, find the timestamp and roll back. This is the first skill beginners should learn.
 
-## 第三章　主界面导览
+## 主界面导览
 
-## Chapter 3 · Main Interface Tour
+## Main Interface Tour
 
 图 2 是软件的主界面，也是使用中最常停留的一屏。把这张图上的六个位置记住，后面所有操作都是在这些位置上发生。
 
@@ -134,9 +134,9 @@ Figure 2 shows the main interface, the screen you will stay on most often. Memor
 
 *Fig. 2 Main interface (Story page): ① top bar ② left navigation ③ chapter bar ④ scene strip ⑤ card area ⑥ preview and scene relations on the right*
 
-### 3.1　顶栏九个按钮
+### 顶栏九个按钮
 
-### 3.1 The Nine Top-bar Buttons
+### The Nine Top-bar Buttons
 
 | 按钮 | 作用 |
 | --- | --- |
@@ -160,9 +160,9 @@ Figure 2 shows the main interface, the screen you will stay on most often. Memor
 | Export Game ▾ | Export panel: desktop / Android / web build |
 | Run ▾ | Start a playtest from the player's view; dropdown chooses "show menu first" or "enter current scene directly" |
 
-### 3.2　剧情页的四层结构
+### 剧情页的四层结构
 
-### 3.2 The Four Layers of the Story Page
+### The Four Layers of the Story Page
 
 剧情页从上到下是四层，写剧本时眼睛基本只在这四层之间移动：
 
@@ -178,9 +178,9 @@ The Story page has four layers from top to bottom; while writing, your eyes most
 3. **Card area**: the performance cards of the current scene, played top to bottom in this order. Each card has a collapse arrow and ↑↓ move buttons on the left, and ✕ delete on the right.
 4. **Add-card bar**: the bottom row of buttons; clicking one inserts that card type right after the currently selected card.
 
-### 3.3　卡片的四个基本动作
+### 卡片的四个基本动作
 
-### 3.3 Four Basic Card Actions
+### Four Basic Card Actions
 
 - 选中：点卡片空白处，卡片高亮，展开它自己的字段。
 - 折叠：点左上角箭头。写完的句子折起来，一屏能看十几张卡。
@@ -192,9 +192,9 @@ The Story page has four layers from top to bottom; while writing, your eyes most
 - **Move**: use ↑ ↓ at the top-right for fine adjustment; you can also drag the card elsewhere.
 - **Delete**: click ✕ at the top-right. If you delete by mistake, roll back on the Versions page.
 
-### 3.4　右侧面板别忽略
+### 右侧面板别忽略
 
-### 3.4 Don't Miss the Right Panel
+### Don't Miss the Right Panel
 
 右上「预览」会实时播放当前场景，「场景关系」列出本场出场角色、用到哪些素材、以及「本场景的去向」——哪张选项去了哪个场景，一眼能看出有没有断链。下方状态栏会写「结构完整，可以导出」或提示有问题，这句话比什么都直接。
 
@@ -210,9 +210,9 @@ Order matters: add images, music and video to the asset library first, so they a
 
 *Fig. 3 Assets page: categories and sorting at the top, asset tiles in the middle, each with an "Add to gallery" switch at its bottom-right*
 
-### 4.1　两种导入方式
+### 两种导入方式
 
-### 4.1 Two Ways to Import
+### Two Ways to Import
 
 - 点顶栏「导入素材」，一次选中多个文件；
 - 或者直接把文件拖进素材页中间的虚线框，支持批量拖入。
@@ -224,9 +224,9 @@ Order matters: add images, music and video to the asset library first, so they a
 
 Supported formats: images PNG / JPG / JPEG / WebP; audio MP3 / OGG / WAV; video MP4 / WEBM / OGG / OGV / MOV / MKV / AVI. The software judges type by content, so even nonstandard extensions are usually recognized correctly.
 
-### 4.2　分类、素材库与排序
+### 分类、素材库与排序
 
-### 4.2 Categories, Asset Folders and Sorting
+### Categories, Asset Folders and Sorting
 
 - 顶部分类：全部、场景、立绘、物品、音乐、音效、语音、视频、界面。点一下只看这一类。
 - 「+ 素材库」是自建文件夹，用来把同类素材分组，比如「第一章背景」「小南立绘」。图鉴的分组也取自素材库名，所以命名规范等于顺便把图鉴分好类。
@@ -236,17 +236,17 @@ Supported formats: images PNG / JPG / JPEG / WebP; audio MP3 / OGG / WAV; video 
 - **+ Asset Folder** creates a custom folder for grouping similar assets, e.g. "Chapter 1 Backgrounds" or "Xiaonan Sprites". Gallery groups also take their names from these folders, so a clear naming scheme organizes your gallery at the same time.
 - The **By Name** button toggles sorting (name / import time). With many assets, prefixes save the most effort: bg_classroom, chara_xiaonan, item_key.
 
-### 4.3　记入图鉴
+### 记入图鉴
 
-### 4.3 Adding to the Gallery
+### Adding to the Gallery
 
 每个素材格子右下角有个「记入图鉴」开关。只有打开它的素材才会出现在玩家看到的图鉴里。想让玩家收集全部背景，就在素材页全选后统一勾选。
 
 Each asset tile has an **Add to gallery** switch at its bottom-right. Only assets with it on appear in the player-facing gallery. If you want players to collect every background, select all on the Assets page and tick the switches together.
 
-### 5.1　三层结构
+### 三层结构
 
-### 5.1 The Three-Layer Structure
+### The Three-Layer Structure
 
 章节 → 场景 → 演出卡。章节是第一层（幕、大段落），场景是实际演出的单位（一个地点、一段时间），演出卡是最小执行单元。运行的时候，卡片严格按从上到下的顺序执行。
 
@@ -258,9 +258,9 @@ Chapter → Scene → Performance Card. A chapter is the first layer (an act, a 
 
 *Fig. 4 Close-up of the Story page card area: chapter bar and scene strip at top, card area in the middle (background card / expanded dialogue card), add-card bar at the bottom*
 
-### 5.2　二十二种演出卡
+### 二十二种演出卡
 
-### 5.2 The Twenty-Two Performance Cards
+### The Twenty-Two Performance Cards
 
 添加演出条上一共 22 个按钮，可以按用途分三组来记：
 
@@ -282,9 +282,9 @@ The add-card bar has 22 buttons in total; group them by purpose:
 | Gameplay | Choice, Hotspot, Item, Shop | Let players choose, click the screen, take items, buy and sell |
 | Logic | Function, Variable, Conditional Jump, Scene Jump, Ending, Interrupt | No visuals; only change values, redirect the flow, or wrap up |
 
-### 5.3　台词卡：逐项看懂
+### 台词卡：逐项看懂
 
-### 5.3 The Dialogue Card, Field by Field
+### The Dialogue Card, Field by Field
 
 台词卡是写得最多的一张卡。字段从上到下：
 
@@ -312,9 +312,9 @@ The dialogue card is the one you write with most. Its fields from top to bottom:
 
 Finish a line and click **+ Add Line** for the next. After more than six consecutive lines, insert a visual change (switch sprite expression or background) — players' eyes get tired otherwise.
 
-### 5.4　场景卡：五种显示方式
+### 场景卡：五种显示方式
 
-### 5.4 The Background Card: Five Display Modes
+### The Background Card: Five Display Modes
 
 场景卡就是换背景。图 2 里那张场景卡上有「覆盖 / 包含 / 按宽 / 按高 / 拉伸 / 原图」这几个按钮，区别只有一个：图片和画布不是一个比例时，怎么补：
 
@@ -336,9 +336,9 @@ A background card swaps the backdrop. The background card in Fig. 2 has "Cover /
 
 Below are the transition effect (cut / cross-fade) and its duration; around 450 ms feels like a slide-change.
 
-### 5.5　选项卡：分支从这里开始
+### 选项卡：分支从这里开始
 
-### 5.5 The Choice Card: Where Branches Begin
+### The Choice Card: Where Branches Begin
 
 选项卡弹出若干按钮，玩家点之前剧本会停住。每个选项可以设四件事：
 
@@ -354,9 +354,9 @@ A choice card pops up several buttons; the script pauses until the player picks 
 3. **Variable effect**: which variable to add/subtract when chosen, e.g. Affection_Xiaonan +1.
 4. **Show condition**: when the variable fails, the option greys out and is unclickable, with a hint — for "not selectable when affection is too low".
 
-### 5.6　收尾三件套：跳转、条件跳转、结局
+### 收尾三件套：跳转、条件跳转、结局
 
-### 5.6 The Closing Trio: Jump, Conditional Jump, Ending
+### The Closing Trio: Jump, Conditional Jump, Ending
 
 - 跳转场景：换到另一个场景，可以指定目标卡片、是否保留当前音乐。
 - 条件跳转：按变量判断走 A 还是 B，可以叠成判断链。大于、小于、等于、大于等于、小于等于、不等于六种比较。
@@ -366,9 +366,9 @@ A choice card pops up several buttons; the script pauses until the player picks 
 - **Conditional Jump**: follow A or B based on a variable; conditions can chain into a decision chain. Six comparisons: >, <, =, ≥, ≤, ≠.
 - **Ending**: the end of a route; set an ending name, ending image, and whether to return to the menu. Completion records are written to saves and the gallery.
 
-## 第六章　角色与立绘
+## 角色与立绘
 
-## Chapter 6 · Characters & Sprites
+## Characters & Sprites
 
 ![image05.png](images/image05.png)
 
@@ -390,9 +390,9 @@ The Characters page registers "who is speaking". Each character has: display nam
 - Sprites should be transparent-background PNGs; the character should take about 70% of the image height with a little empty space at the bottom, so it doesn't look cropped at runtime.
 - The name color sets the label above the dialog box. When two characters trade lines, separate colors let players tell who is speaking at a glance.
 
-## 第七章　变量：让选择有后果
+## 变量：让选择有后果
 
-## Chapter 7 · Variables: Making Choices Matter
+## Variables: Making Choices Matter
 
 ![image06.png](images/image06.png)
 
@@ -400,25 +400,25 @@ The Characters page registers "who is speaking". Each character has: display nam
 
 *Fig. 6 Variables page: one card per variable, listing by chapter where it was modified or checked*
 
-### 7.1　建一个变量
+### 建一个变量
 
-### 7.1 Creating a Variable
+### Creating a Variable
 
 在「变量」页点「新建变量」，填变量名、初始值、说明。「合并到」决定它显示在哪里：单独显示为画面左上角的小牌，或合并进「状态」这个整合 UI 里。勾「显示名称」玩家才看得见。
 
 On the Variables page click **New Variable** and fill in the name, initial value and description. **Merge into** decides where it shows: as a small badge at the top-left of the screen, or merged into the consolidated "Status" UI. Tick **Show name** for players to see it.
 
-### 7.2　它在哪里被改过，一眼能查
+### 它在哪里被改过，一眼能查
 
-### 7.2 See Where It Was Changed at a Glance
+### See Where It Was Changed at a Glance
 
 每个变量卡下面会自动列出使用位置，并按章节分组，例如「第一章 · 雨夜　1 处」，点标题能展开/折叠。右边还有「去看」直接跳到那张卡。页面右上「全部收起」一次收完——几十个变量的大工程，这个功能能省很多时间。
 
 Each variable card automatically lists usage locations, grouped by chapter, e.g. "Chapter 1 · Rainy Night · 1 place". Click a heading to expand/collapse. **Go to** on the right jumps straight to that card. **Collapse all** at the top-right closes them at once — in a big project with dozens of variables, this saves a lot of time.
 
-### 7.3　怎么加、怎么减、怎么判
+### 怎么加、怎么减、怎么判
 
-### 7.3 How to Add, Subtract and Check
+### How to Add, Subtract and Check
 
 - 加：变量卡、台词卡的变量附赠、选项效果、交互动作，四个地方都能改。
 - 减：同样四个地方，但受下限保护——减到下限就停住并提示，不会出现负数。
@@ -428,9 +428,9 @@ Each variable card automatically lists usage locations, grouped by chapter, e.g.
 - **Subtract**: same four places, but protected by a floor — it stops at the floor with a hint and never goes negative.
 - **Check**: conditional jump cards, choice show conditions and hotspot click conditions all read the same value.
 
-### 7.4　命名建议
+### 命名建议
 
-### 7.4 Naming Suggestions
+### Naming Suggestions
 
 - 按用途加前缀：好感_、金币、进度_、标记_。
 - 一个含义只用一个变量，不要「好感」和「好感度」并存。
@@ -440,9 +440,9 @@ Each variable card automatically lists usage locations, grouped by chapter, e.g.
 - One meaning gets one variable; don't keep both "Affection" and "Affection Score".
 - Once named, don't rename lightly: old cards record the name; renaming loses references.
 
-## 第八章　物品与商店
+## 物品与商店
 
-## Chapter 8 · Items & Shops
+## Items & Shops
 
 ![image07.png](images/image07.png)
 
@@ -450,25 +450,25 @@ Each variable card automatically lists usage locations, grouped by chapter, e.g.
 
 *Fig. 7 Items page: item definitions on the left, inventory preview and sorting on the right*
 
-### 8.1　新建物品
+### 新建物品
 
-### 8.1 Creating an Item
+### Creating an Item
 
 填物品名、图标、描述。图标建议用正方形 PNG，运行时按等比完整显示，不会被裁切。
 
 Fill in the item name, icon and description. The icon should be a square PNG; it displays fully and proportionally at runtime without cropping.
 
-### 8.2　物品栏长什么样
+### 物品栏长什么样
 
-### 8.2 What the Inventory Looks Like
+### What the Inventory Looks Like
 
 玩家点左下角「物品」按钮打开物品栏：格子按名称排序，每页 15 个，超出自动分页。鼠标悬停显示名称与描述，点开看大图。
 
 Players open the inventory via the **Items** button at the bottom-left: tiles sort by name, 15 per page with automatic pagination. Hover shows name and description; click to view a large image.
 
-### 8.3　三种发放方式
+### 三种发放方式
 
-### 8.3 Three Ways to Grant Items
+### Three Ways to Grant Items
 
 - 物品卡：直接给或收回。勾「显示物品按钮」后，玩家才能随时打开物品栏；没选具体物品时，这张卡只负责让按钮出现，不发放任何东西、也不弹提示——这是有意设计的用法。
 - 交互点动作：点画面某处拿到物品。
@@ -478,9 +478,9 @@ Players open the inventory via the **Items** button at the bottom-left: tiles so
 - **Hotspot action**: obtain an item by clicking a spot on the screen.
 - **Shop purchase / Craft**: buy with money, or craft from materials.
 
-### 8.4　商店卡
+### 商店卡
 
-### 8.4 The Shop Card
+### The Shop Card
 
 商店卡在运行时弹出一个货架面板，玩家可以买也可以卖。货品在卡片里逐条添加，每条设：物品、单价、初始库存、库存上限。
 
@@ -496,9 +496,9 @@ At runtime the shop card pops up a shelf panel where players can buy and sell. A
 - Buying and spending use the same variable (default "Coins"); you can rename it on the shop card.
 - Closing the shop returns to where it was opened, without interrupting the current performance.
 
-## 第九章　交互点：让画面能点
+## 交互点：让画面能点
 
-## Chapter 9 · Interactive Hotspots
+## Interactive Hotspots
 
 到目前为止，玩家只能往下读。想让玩家真的去「点画面某处」——摸抽屉、敲门、翻书包——就靠交互点。交互点的本质是「一块透明的可点区域」，贴上交互图片只是方便你对位。
 
@@ -510,17 +510,17 @@ So far players can only read onward. To let them actually "click somewhere on sc
 
 *Fig. 8 Interaction page: interaction-only image library on the left, "hotspots for this scene" on the right; "add hotspot to this scene" inserts a card straight into the script*
 
-### 9.1　交互图片是独立的一库
+### 交互图片是独立的一库
 
-### 9.1 Interaction Images Are a Separate Library
+### Interaction Images Are a Separate Library
 
 交互页的图片专门给热区用，不会出现在素材页的常规分类里，避免和背景、立绘混在一起。可以直接拖图片进左边那一栏导入，也能建文件夹、按名称排序、改名。
 
 Images on the Interaction page are dedicated to hotspots and do not appear in the regular Assets categories, keeping them separate from backgrounds and sprites. Drag images into the left column to import; you can also create folders, sort by name and rename.
 
-### 9.2　做一个交互点
+### 做一个交互点
 
-### 9.2 Making a Hotspot
+### Making a Hotspot
 
 1. 进到要加交互的场景，在底部添加演出条点「交互」；或直接在交互页点「给这一场加交互」。
 2. 在卡片里选一张交互图片，它会以半透明显示在画面上。
@@ -534,9 +534,9 @@ Images on the Interaction page are dedicated to hotspots and do not appear in th
 4. Set the click actions: jump, grant item, change variable, open shop, pop interaction window, play SFX… several actions can be attached at once.
 5. Click **Run** to test whether the hotspot lands correctly; come back and fine-tune if not.
 
-### 9.3　三个常见毛病
+### 三个常见毛病
 
-### 9.3 Three Common Issues
+### Three Common Issues
 
 - 点了没反应：动作列表是空的，或者目标卡片被删了。
 - 热区被挡住：交互卡排在了立绘卡前面，把它拖到后面。
@@ -546,9 +546,9 @@ Images on the Interaction page are dedicated to hotspots and do not appear in th
 - **Hotspot blocked**: the interaction card sits before the sprite card; drag it later in the order.
 - **Position mismatch**: the editor preview ratio and the run window differ; check against the same canvas resolution.
 
-## 第十章　菜单页：玩家的第一屏
+## 菜单页：玩家的第一屏
 
-## Chapter 10 · Menu Page: The Player's First Screen
+## Menu Page: The Player's First Screen
 
 ![image09.png](images/image09.png)
 
@@ -556,17 +556,17 @@ Images on the Interaction page are dedicated to hotspots and do not appear in th
 
 *Fig. 9 Menu page: forms on the left, live preview on the right; every change shows immediately*
 
-### 10.1　先决定「打开游戏后是什么」
+### 先决定「打开游戏后是什么」
 
-### 10.1 Decide "What Happens on Launch"
+### Decide "What Happens on Launch"
 
 最上面的「打开游戏时」有两个选择：先显示菜单 或 直接进游戏。做完整作品选前者，做片段测试选后者。
 
 The topmost **On launch** setting has two choices: show the menu first, or enter the game directly. Pick the former for a full work, the latter for a fragment test.
 
-### 10.2　左边三块表单
+### 左边三块表单
 
-### 10.2 The Three Form Panels on the Left
+### The Three Form Panels on the Left
 
 - 画面：菜单背景图、菜单音乐、音量、底色与不透明度、压暗画面。压暗能把背景图压下去，让标题和按钮浮起来。
 - 标题：标题文字（留空就不显示）、字号、颜色。
@@ -576,9 +576,9 @@ The topmost **On launch** setting has two choices: show the menu first, or enter
 - **Title**: title text (empty = hidden), font size, color.
 - **Menu panel**: horizontal/vertical position, panel width, corner radius, base color, opacity, border color, line style (solid/dashed/dotted/double), thickness. For a narrow strip on the right, adjust the horizontal position and width.
 
-### 10.3　菜单项与菜单文字
+### 菜单项与菜单文字
 
-### 10.3 Menu Items and Menu Labels
+### Menu Items and Menu Labels
 
 「菜单项」管按钮本身的样子：文字颜色、选中颜色、大小、间距、圆角、按钮底图。
 
@@ -592,9 +592,9 @@ The topmost **On launch** setting has two choices: show the menu first, or enter
 
 Note: **Continue** and **Load** are clickable only with a save; they grey out automatically without one. **Settings** opens the in-game settings panel. These are deliberate designs, not bugs.
 
-## 第十一章　界面外观：一次改好所有卡
+## 界面外观：一次改好所有卡
 
-## Chapter 11 · Interface Appearance: Style Every Card at Once
+## Interface Appearance: Style Every Card at Once
 
 ![image10.png](images/image10.png)
 
@@ -602,17 +602,17 @@ Note: **Continue** and **Load** are clickable only with a save; they grey out au
 
 *Fig. 10 Interface page: global color presets along the top, then groups by card type for dialog box, choice card and title card appearance*
 
-### 11.1　先选一套配色
+### 先选一套配色
 
-### 11.1 Pick a Color Scheme First
+### Pick a Color Scheme First
 
 最上面五个预设：琥珀夜色、靛蓝夜色、咖啡旧纸、墨绿苔色、机械军工。点一下整套外观就换过去，做风格判断最快。不满意就自己往下调，右上「恢复默认外观」一键还原。
 
 The five presets at the top: Amber Night, Indigo Night, Coffee Paper, Moss Green, Military. One click swaps the whole look — the fastest way to judge a style. If none fits, adjust below; **Restore Default Appearance** at the top-right resets everything in one click.
 
-### 11.2　按卡片类型分组调
+### 按卡片类型分组调
 
-### 11.2 Adjust by Card Type
+### Adjust by Card Type
 
 每一组只管一种卡，改完右侧预览立刻变。以台词卡为例：对话框底色、圆角、边框颜色/线型/粗细，正文颜色、名字颜色，再往下可以上传对话框边框图、对话框底图、名字牌——想要木框、羊皮纸这类质感，就靠这三张图。
 
@@ -622,9 +622,9 @@ Each group handles one card type; the preview on the right updates immediately. 
 
 Remember the priority: if a card set its own color or size, the card wins; empty fields fall back to the Interface page. So if "changing here has no effect", check whether that card overrides it.
 
-### 11.3　几个最值得先调的地方
+### 几个最值得先调的地方
 
-### 11.3 What to Tune First
+### What to Tune First
 
 - 对话框：圆角大一点、透明度低一点，长台词在 720p 下读起来更舒服。
 - 选项按钮：宽度模式、间距、可用与不可用的配色。不可用态要够明显，玩家才知道为什么点不动。
@@ -636,9 +636,9 @@ Remember the priority: if a card set its own color or size, the card wins; empty
 - **Inventory & gallery**: tile size, column count, locked-slot style.
 - **Global**: click SFX, transition duration, default autoplay state.
 
-### 11.4　三个「一改就好看」的数值
+### 三个「一改就好看」的数值
 
-### 11.4 Three Numbers That Instantly Improve the Look
+### Three Numbers That Instantly Improve the Look
 
 不用配色天赋，先调这三组，画面立刻不像默认模板：
 
@@ -656,9 +656,9 @@ No design talent needed; tune these three first and the look stops feeling like 
 | Body font size / line height | 20–22 pt at 720p, line height 1.8–1.9 | No more than two-and-a-half lines per row; easier to read |
 | Choice button spacing / radius | Spacing 8–12px, radius 6–10px | Gaps between buttons reduce mis-clicks by finger and mouse |
 
-## 第十二章　试玩：把作品跑起来
+## 试玩：把作品跑起来
 
-## Chapter 12 · Playtest: Running Your Work
+## Playtest: Running Your Work
 
 顶栏「运行」会在一个独立窗口里启动作品。这个窗口和最终导出的成品表现一致，所见即所得，所以每次改完都值得跑一遍。
 
@@ -670,9 +670,9 @@ No design talent needed; tune these three first and the look stops feeling like 
 
 *Fig. 11 First screen of the run window: the Menu page. This is the "show menu first" look; buttons come from the Menu page settings*
 
-### 12.1　控制条
+### 控制条
 
-### 12.1 The Control Bar
+### The Control Bar
 
 画面底部一排按钮，从左到右：A 自动（自动推进台词，再点取消）、▶ 快进（快速跳过文本，遇到选项自动停）、S 存档、L 读档、C 历史（看已经播过的台词）、⚙ 设置、↻ 重来。左下角「物品」按钮只在剧本让它出现时才可用。
 
@@ -684,9 +684,9 @@ The bottom row of buttons, left to right: A Auto (advance dialogue automatically
 
 *Fig. 12 Performance pauses when a choice appears; buttons stack top to bottom and highlight on hover*
 
-### 12.2　几个典型画面
+### 几个典型画面
 
-### 12.2 Typical Screens
+### Typical Screens
 
 图 13 是正常演出中的一帧：左上角是变量小牌（金币 60、好感_小南 0），画面中间弹出「获得【铜钥匙】」的提示，左下角出现了「物品」按钮，对话框上方是角色名「阿岚」。一张画面里同时出现了变量、物品、角色名三种系统，这就是它们协同工作的样子。
 
@@ -698,9 +698,9 @@ Figure 13 is a frame from normal play: the variable badge at top-left (Coins 60,
 
 *Fig. 13 A frame at runtime: variables, item pickup notice, character name and item button all in effect*
 
-### 12.3　试玩时该看什么
+### 试玩时该看什么
 
-### 12.3 What to Check During Playtest
+### What to Check During Playtest
 
 - 每条分支都走一遍，特别是有条件跳转的地方。
 - 换场景后音乐有没有叠在一起——这是最常见的毛病。
@@ -712,13 +712,13 @@ Figure 13 is a frame from normal play: the variable badge at top-left (Coins 60,
 - Verify choice disabled states, item count changes, and that shop stock adds up.
 - Check Scene Relations for broken links under "this scene's destinations".
 
-## 第十三章　导出与发布
+## 导出与发布
 
-## Chapter 13 · Export & Publish
+## Export & Publish
 
-### 13.1　电脑版
+### 电脑版
 
-### 13.1 Desktop Build
+### Desktop Build
 
 1. 点顶栏「导出游戏 ▾」，在面板里选「电脑版」。
 2. 选输出目录、填成品名，点开始导出。
@@ -728,9 +728,9 @@ Figure 13 is a frame from normal play: the variable badge at top-left (Coins 60,
 2. Pick the output folder, enter the build name, and start the export.
 3. You get an executable plus a resource folder. These must be packaged together; copying only the exe won't open.
 
-### 13.2　安卓版
+### 安卓版
 
-### 13.2 Android Build
+### Android Build
 
 1. 在同一面板切到「安卓版」，设应用名、包名、版本号、图标。
 2. 软件会先算素材总体积。超过 4GB 会拦下来，提示先精简视频。
