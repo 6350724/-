@@ -622,6 +622,39 @@ Each group handles one card type; the preview on the right updates immediately. 
 
 Remember the priority: if a card set its own color or size, the card wins; empty fields fall back to the Interface page. So if "changing here has no effect", check whether that card overrides it.
 
+### 几个最值得先调的地方
+
+### What to Tune First
+
+- 对话框：圆角大一点、透明度低一点，长台词在 720p 下读起来更舒服。
+- 选项按钮：宽度模式、间距、可用与不可用的配色。不可用态要够明显，玩家才知道为什么点不动。
+- 物品栏与图鉴：格子大小、列数、锁定位样式。
+- 全局：点击音效、过渡时长、自动播放的默认状态。
+
+- **Dialog box**: larger radius, lower opacity; long lines read more comfortably at 720p.
+- **Choice buttons**: width mode, spacing, enabled/disabled colors. The disabled state must be clear, so players know why it is unclickable.
+- **Inventory & gallery**: tile size, column count, locked-slot style.
+- **Global**: click SFX, transition duration, default autoplay state.
+
+### 三个「一改就好看」的数值
+
+### Three Numbers That Instantly Improve the Look
+
+不用配色天赋，先调这三组，画面立刻不像默认模板：
+
+No design talent needed; tune these three first and the look stops feeling like the default template:
+
+| 位置 | 建议值 | 为什么 |
+| --- | --- | --- |
+| 对话框 圆角 / 不透明度 | 圆角 12–16px，不透明度 70–80% | 太方像表格，太透会看不清字 |
+| 对话框 正文 字号 / 行距 | 720p 下 20–22 号、行距 1.8–1.9 | 一行不超过两行半，读起来不累 |
+| 选项卡 按钮 间距 / 圆角 | 间距 8–12px，圆角 6–10px | 按钮之间留缝，手指和鼠标都不易点错 |
+
+| Location | Suggested | Why |
+| --- | --- | --- |
+| Dialog box radius / opacity | Radius 12–16px, opacity 70–80% | Too square looks like a table; too transparent makes text hard to read |
+| Body font size / line height | 20–22 pt at 720p, line height 1.8–1.9 | No more than two-and-a-half lines per row; easier to read |
+| Choice button spacing / radius | Spacing 8–12px, radius 6–10px | Gaps between buttons reduce mis-clicks by finger and mouse |
 
 ## 试玩：把作品跑起来
 
@@ -764,3 +797,23 @@ Only these shortcuts are currently implemented; use interface buttons for everyt
 *教程基于 v9.39.315 的真实界面截图编写。软件更新后界面若有微调，以软件内的即时文字提示为准。*
 
 *This tutorial is based on real interface screenshots of v9.39.315. If the interface shifts after updates, follow the in-app on-screen prompts.*
+
+## 捐赠支持
+
+## Support the Project
+
+您的捐赠将用于支持开发和维护工作，包括但不限于服务器维护、域名续费等。如果这个工具对您有帮助，欢迎请我喝杯咖啡。
+
+Your donations support ongoing development and maintenance, including but not limited to server upkeep and domain renewal. If this tool has been helpful, feel free to buy me a coffee.
+
+**💚 请我喝咖啡**
+
+**💚 Buy Me a Coffee**
+
+| 支付宝收款码 | 微信收款码 |
+| --- | --- |
+| ![支付宝收款码](images/qr-alipay.jpg) | ![微信收款码](images/qr-wechat.jpg) |
+
+| Alipay QR Code | WeChat QR Code |
+| --- | --- |
+| ![Alipay QR Code](images/qr-alipay.jpg) | ![WeChat QR Code](images/qr-wechat.jpg) |
