@@ -764,6 +764,14 @@ Only these shortcuts are currently implemented; use interface buttons for everyt
 
 *This tutorial is based on real interface screenshots of v9.39.315. If the interface shifts after updates, follow the in-app on-screen prompts.*
 
+还有一些快捷操作比如按住演出卡和场景可以拖拽方便修改位置等。
+
+目前还有一些功能我还没测试，可能有bug，后续我会陆续修复。
+
+There are also some quick operations, such as holding down the performance card and scene to drag and modify positions conveniently.
+
+There are still some features I haven’t tested yet, which may have bugs. I will address them one by one in the future.
+
 ## 捐赠支持
 
 ## Support the Project
