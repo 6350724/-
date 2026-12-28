@@ -768,10 +768,12 @@ Only these shortcuts are currently implemented; use interface buttons for everyt
 
 目前还有一些功能我还没测试，可能有bug，后续我会陆续修复。
 
+本软件完全免费。
 There are also some quick operations, such as holding down the performance card and scene to drag and modify positions conveniently.
 
 There are still some features I haven’t tested yet, which may have bugs. I will address them one by one in the future.
 
+This software is completely free.
 ## 捐赠支持
 
 ## Support the Project
